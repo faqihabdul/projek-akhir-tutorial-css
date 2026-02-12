@@ -1,0 +1,555 @@
+/* variable warna */
+:root {
+    --peach:  #ffdab9;
+    --dark:  #2f4f4f;
+    --cyan:  #e0ffff;
+    --brown:  #3e2723;
+    --green:  #25d366;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body,html {
+    padding: 0px;
+    margin: 0px;
+    font-family: "Playfair Display", serif;
+    scroll-behavior:smooth
+}
+
+/* style untuk navigasi */
+#nav-container {
+    background-color: var(--cyan);
+    position: sticky;
+    top: 0px;
+    z-index: 1;
+}
+
+.nav-flex {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    height: 60px;
+}
+
+.nav-flex label, #humberger {
+    display: none;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    padding: 0px;
+    margin: 0px;
+}
+
+nav ul li a{
+    display: block;
+    padding: 0px 15px;
+    color: var(--dark);
+    text-decoration: none;
+    text-transform: uppercase;
+    line-height: 60px;
+    font-weight: 550;
+}
+
+nav ul li a:hover {
+    background-color: var(--peach);
+    transition: all 0.3s;
+}
+
+.nav-brand h2{
+    margin: 0px 0px 0px 15px;
+    line-height: 60px;
+    color: var(--dark);
+    font-size: 25px;
+}
+
+/* untuk syle bagian hero */
+#hero-image {
+    background-image: url(../img/hero_image.png);
+    height: 100vh; /* artinya tingginya 1 web gitu pokoknya*/
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.text {
+    text-align: center;
+    color: var(--cyan);
+    font-size: 18px;
+    padding: 100px;
+}
+
+.button {
+    display: inline-block;
+    text-decoration: none;
+    background-color: var(--green);
+    color: var(--cyan);
+    padding: 12px;
+    border-radius: 20px;
+    margin-top: 10px;
+    font-size: 16px;
+
+}
+
+.button:hover {
+    background-color: var(--dark);
+    transition: all 0.2s;
+    transform: translateY(-7px);
+}
+
+.button i {
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+
+/* memberi ukuran main */
+main {
+    width: 80%;
+    margin: auto;
+}
+
+/* ini untuk bagian about*/
+#about h1 {
+    color: var(--dark);
+    text-align: center;
+    margin-top:70px;
+}
+
+.deskripsi-about {
+    text-align: center;
+    color: var(--dark);
+    font-size: 18px;
+    margin-top: -15px;
+}
+
+.about-flex {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin: 30px 0px;
+}
+
+.about-img,.about-text {
+    width: 50%;
+    margin: 12px;
+}
+
+.about-img img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+/* section services */
+#services h1 {
+    color: var(--dark);
+    text-align: center;
+    margin-top: 70px;
+}
+
+.deskripsi-services {
+    text-align: center;
+    color: var(--dark);
+    margin-top: -15px;
+}
+
+.services-card-flex {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 30px auto;
+}
+
+.services-items {
+    width: 25%;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.services-items i {
+    color: var(--peach);
+}
+
+/* bagian catalog */
+#catalog h1 {
+    color: var(--dark);
+    text-align: center;
+    margin-top:70px;
+}
+
+.deskripsi-catalog {
+    text-align: center;
+    color: var(--dark);
+    font-size: 18px;
+    margin-top: -15px;
+}
+
+.catalog-flex {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 30px auto;
+}
+
+.catalog-items {
+    width: 25%; 
+    text-align: center;
+    padding: 8px;
+}
+
+.catalog-items img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+.catalog-items h3 {
+    font-size: 18px;
+    color: var(--dark);
+    margin: 10px 0px;
+}
+
+.catalog-items p {
+    font-size: 14px;
+    color: var(--dark);
+}
+
+.container-catalog-chat {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+    border-bottom: 2px solid var(--peach);
+}
+
+.catalog-price span {
+    color: var(--dark);
+    font-weight: bold;
+    font-size: 16px;
+    
+}
+
+.button-chat button {
+    border: none;
+    background-color: var(--green);
+    padding: 7px;
+    border-radius: 7px;
+    color: white;
+    margin-bottom: 8px;
+}
+
+.button-chat button:hover {
+    background-color: var(--dark);
+    transition: all 0.3s;
+    transform: translateX(7px);
+}
+
+/* bagian section portofolio */
+#portofolio h1 {
+    color: var(--dark);
+    text-align: center;
+    margin-top:70px;
+}
+
+#portofolio .deskripsi-portofolio {
+    text-align: center;
+    color: var(--dark);
+    font-size: 18px;
+    margin-top: -15px;
+}
+
+.portofolio-flex {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 30px auto;
+    justify-content: space-evenly;
+}
+
+.portofolio-items {
+    width: 25%;
+    padding: 5px;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.portofolio-items img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.portofolio-items img:hover {
+    transform: scale(1.1);
+    transition: all 0.3s;
+}
+
+/* untuk bagian contact */
+#contact h1{
+    color: var(--dark);
+    text-align: center;
+    margin-top:70px;
+}
+
+#contact .deskripsi-contact {
+    text-align: center;
+    color: var(--dark);
+    font-size: 18px;
+    margin-top: -15px;
+}
+
+.contact-flex {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin: 30px auto;
+}
+
+.map {
+    width: 60%;
+
+}
+
+.map h3 {
+    text-align: center;
+    color: var(--dark);
+    font-size: 22px;
+}
+
+.map iframe {
+    border-radius: 10px;
+}
+
+.social-media {
+    width: 40%;
+}
+
+.social-media h3 {
+    text-align: center;
+    color: var(--dark);
+    font-size: 22px;
+}
+
+.social-icon {
+    display: block;
+    width: 100%;
+    text-decoration: none;
+    color: var(--cyan);
+    margin: 10px;
+    text-align: center;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.facebook {
+    background-color: #1877F2;
+}
+
+.tiktok {
+    background: linear-gradient(90deg, #25F4EE 0%, #000000 50%, #FE2C55 100%);
+}
+
+.youtube {
+    background-color: #FF0000;
+}
+
+.github {
+    background-color:#181717;
+}
+
+.social-icon:hover {
+    opacity: 0.7;
+}
+
+.social-icon i {
+    margin-right: 5px ;
+}
+
+footer{
+    background-color: var(--cyan);
+    margin-top: 60px;
+    padding: 30px 8px;
+    color: var(--dark);
+}
+
+footer a {
+    text-decoration: none;
+    color: var(--dark);
+}
+
+footer a:hover {
+    text-decoration: underline;
+
+}
+
+
+.footer-flex {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-flow: row wrap;
+    overflow: auto;
+}
+
+.footer-flex section {
+    width: 25%;
+    text-align: center;
+
+}
+
+.footer-flex section ul {
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+.footer-copyright {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-flow: row wrap;
+}
+
+
+
+
+/* untuk responsive tablet */
+/* reponsive untuk icon humberger */
+@media screen and (max-width:768px) {
+    
+    
+    /* untuk icon humberger */
+    .nav-flex label {
+        display: inline-block;
+        color: var(--dark);
+        font-size: 30px;
+        margin: 10px;
+        margin-top: 10px;
+    }
+
+
+    /* untuk si ulnya */
+    nav ul {
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 60px;
+        left: 0px;
+    }
+    
+    
+    nav ul li a {
+        background-color: var(--cyan);
+        padding: 0px 15px;
+    }
+    
+    /* memindahkan nama brand ke kanan */
+    .nav-brand h2 {
+        position: absolute;
+        right: 20px;
+    }
+    .nav-flex nav {
+        display: none;
+    }
+    
+    /* memunculkan menu ketika humberger diklik */
+    #nav-container .nav-flex input:checked ~ nav {
+        display: flex;
+    }
+
+    /* hanya untuk kasih garis */
+    .border-home {
+        border-top: 1.3px solid var(--dark);
+    }
+
+    /* bagian about */
+    .about-flex {
+        flex-direction: column;
+    }
+
+    .about-img,.about-text {
+    width: auto;
+    margin: 12px;
+    }
+
+    .order-2 {
+    order: 2;
+    }
+
+    /* untuk bagian card services */
+    .services-items {
+        width: 50%;
+    }
+
+    /* untuk bagian katalog */
+    .catalog-items {
+        width: 50%;
+    }
+    .catalog-price span {
+    color: var(--dark);
+    font-weight: bold;
+    font-size: 18px;
+    }
+
+    /* untuk bagian portofolio */
+    .portofolio-items {
+        width: 30%;
+    }
+
+    /* untuk contact  */
+    .contact-flex {
+        flex-direction: column;
+    }
+    .map,.social-media{
+        width: 100%;
+    }
+
+    /* footer */
+    .footer-flex section {
+    width: 50%;
+}
+
+}
+
+/* reponsive untuk handphone */
+@media screen and (max-width:481px) {
+
+    /* untuk bagian services */
+    .services-items {
+        width: 100%;
+    }
+
+    /* untuk bagian catalog */
+    .catalog-items {
+        width: 100%;
+    }
+
+    .catalog-price span {
+    color: var(--dark);
+    font-weight: bold;
+    font-size: 20px;
+}
+
+    .portofolio-items {
+    width: 50%;
+}
+
+/* footer */
+.footer-flex section {
+    width: 100%;
+}
+
+}
+
+
